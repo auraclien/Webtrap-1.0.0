@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "webtrap",
+  "version": "${version}",
+  "name": "WebTrap",
+  "description": "Ставит паутину по кнопке V прямо в блок игрока",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "client": ["com.foldcraft.webtrap.WebTrapClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "fabric-api": "*",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}
