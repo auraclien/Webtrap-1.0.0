@@ -30,3 +30,8 @@ processResources {
 tasks.withType(JavaCompile).configureEach {
     it.options.release = 21
 }
+
+// ФИКС ДЛЯ 1.21.11 (отключаем Javadoc)
+tasks.withType(Javadoc).configureEach {
+    enabled = false
+}
